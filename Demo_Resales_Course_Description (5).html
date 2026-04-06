@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Demo Resales — How to Become a $10,000 Monthly Reseller</title>
+<style>
+*{box-sizing:border-box;margin:0;padding:0}
+body{background:rgb(12,12,12);font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',sans-serif;color:#fff}
+.hero{text-align:center;padding:4rem 1.5rem 3rem;border-bottom:1px solid #1A1A1A}
+.eyebrow{font-size:10px;letter-spacing:0.22em;font-weight:700;color:#E8223C;text-transform:uppercase;margin-bottom:1rem}
+h1{font-family:Georgia,serif;font-size:44px;font-weight:400;line-height:1.12;color:#fff;max-width:740px;margin:0 auto 1.2rem;letter-spacing:-0.5px}
+h1 span{color:#E8223C}
+.hero-sub{font-size:16px;color:#777;line-height:1.75;max-width:560px;margin:0 auto 2rem}
+
+/* ═══════════════════════════════════════════════════════
+   BUTTON LINKS — replace YOUR_COURSE_URL_HERE with your
+   actual course checkout page URL, e.g.:
+   https://learnworlds.com/your-course/checkout
+   There are 3 buttons total. Change all three.
+═══════════════════════════════════════════════════════ */
+.cta-btn{display:inline-block;background:#E8223C;color:#fff;font-size:15px;font-weight:600;padding:15px 40px;border-radius:8px;cursor:pointer;text-decoration:none;letter-spacing:0.02em}
+.cta-btn:hover{background:#C01A2E}
+
+.cta-note{font-size:11px;color:#555;letter-spacing:0.04em;margin-top:0.6rem}
+.stats-bar{display:grid;grid-template-columns:repeat(4,1fr);background:rgb(12,12,12);border-bottom:1px solid #1A1A1A}
+.stat{padding:1.5rem 1rem;text-align:center;border-right:1px solid #1A1A1A}
+.stat:last-child{border-right:none}
+.stat-val{font-family:Georgia,serif;font-size:32px;color:#fff}
+.stat-label{font-size:11px;color:#555;margin-top:4px}
+.section{padding:3rem 1.5rem;max-width:900px;margin:0 auto}
+.sec-label{font-size:10px;letter-spacing:0.2em;color:#E8223C;text-transform:uppercase;font-weight:600;margin-bottom:0.4rem}
+.sec-title{font-family:Georgia,serif;font-size:30px;font-weight:400;color:#fff;margin-bottom:0.8rem;line-height:1.2}
+.sec-body{font-size:14px;color:#777;line-height:1.8;margin-bottom:1.5rem}
+hr{border:none;border-top:1px solid #1A1A1A;margin:0}
+.pain-grid{display:grid;grid-template-columns:1fr 1fr;gap:0;background:rgb(12,12,12);border:1px solid #1A1A1A;border-radius:10px;overflow:hidden;margin-bottom:1.5rem}
+.pain-cell{background:rgb(12,12,12);padding:1.1rem 1.25rem;font-size:13.5px;color:#666;line-height:1.55}
+.pain-cell::before{content:"— ";color:#E8223C}
+.modules-list{display:flex;flex-direction:column}
+.mod{display:flex;gap:14px;padding:1.1rem 0;border-bottom:1px solid #1A1A1A}
+.mod:last-child{border-bottom:none}
+.mod-num{font-family:Georgia,serif;font-size:24px;color:#E8223C;min-width:32px}
+.mod-title{font-size:14px;font-weight:600;color:#ddd;margin-bottom:4px}
+.mod-desc{font-size:12.5px;color:#555;line-height:1.6}
+.bonus-grid{display:grid;grid-template-columns:1fr 1fr;gap:1rem;margin-bottom:1.5rem}
+.bonus-card{background:rgb(12,12,12);border:1px solid #1A1A1A;border-radius:10px;padding:1.1rem 1.25rem}
+.bonus-tag{font-size:10px;font-weight:700;letter-spacing:0.1em;color:#E8223C;text-transform:uppercase;margin-bottom:0.4rem}
+.bonus-title{font-size:14px;font-weight:600;color:#ddd;margin-bottom:4px}
+.bonus-body{font-size:12px;color:#555;line-height:1.6}
+.red-section{background:#E8223C;padding:3rem 1.5rem;text-align:center}
+.red-title{font-family:Georgia,serif;font-size:30px;font-weight:400;color:#fff;margin-bottom:0.5rem}
+.red-sub{font-size:14px;color:#FFAAAA;line-height:1.7;max-width:560px;margin:0 auto 1.5rem}
+.checks{display:flex;flex-direction:column;gap:10px;max-width:520px;margin:0 auto 2rem;text-align:left}
+.check-row{display:flex;align-items:flex-start;gap:10px;font-size:14px;color:#fff}
+.chk{width:20px;height:20px;background:#A01528;border-radius:4px;display:flex;align-items:center;justify-content:center;font-size:11px;font-weight:700;color:#fff;flex-shrink:0;margin-top:1px}
+.what-grid{display:grid;grid-template-columns:1fr 1fr 1fr;gap:1rem;margin-bottom:1.5rem}
+.what-card{background:rgb(12,12,12);border:1px solid #1A1A1A;border-radius:10px;padding:1rem}
+.what-title{font-size:13.5px;font-weight:600;color:#ddd;margin-bottom:4px}
+.what-body{font-size:12px;color:#555;line-height:1.55}
+.faq{padding:1.1rem 0;border-bottom:1px solid #1A1A1A}
+.faq:last-child{border-bottom:none}
+.faq-q{font-size:14px;font-weight:600;color:#ddd;margin-bottom:6px}
+.faq-a{font-size:13px;color:#666;line-height:1.65}
+.final-cta{background:rgb(12,12,12);border-top:1px solid #1A1A1A;text-align:center;padding:4rem 1.5rem}
+.final-title{font-family:Georgia,serif;font-size:30px;font-weight:400;color:#fff;max-width:640px;margin:0 auto 0.7rem;line-height:1.25}
+.final-sub{font-size:14px;color:#666;margin-bottom:2rem;line-height:1.7}
+.price-was{font-size:13px;color:#555;text-decoration:line-through;margin-bottom:0.2rem}
+.price-now{font-family:Georgia,serif;font-size:48px;color:#fff;margin-bottom:0.3rem}
+.price-desc{font-size:12px;color:#555;margin-bottom:1.5rem}
+.footer-note{margin-top:1rem;font-size:11px;color:#444}
+@media(max-width:640px){h1{font-size:28px}.stats-bar{grid-template-columns:1fr 1fr}.what-grid{grid-template-columns:1fr 1fr}.pain-grid{grid-template-columns:1fr}.bonus-grid{grid-template-columns:1fr}}
+</style>
+</head>
+<body>
+
+<div class="hero">
+  <div class="eyebrow">Demo Resales — The Complete Course</div>
+  <h1>How to Become a <span>$10,000</span> Monthly Reseller — Starting This Week.</h1>
+  <p class="hero-sub">The exact step-by-step system used by real sellers to build full-time income on Depop and beyond — with no experience, no huge investment, and no guesswork.</p>
+  <a class="cta-btn" href="https://demosales.learnworlds.com/course/how-to-be-a-succesful-depop-seller">Enrol Now — Get Instant Access</a>
+  <div class="cta-note">7 complete modules · Lifetime access · Private supplier list included</div>
+</div>
+
+<div class="stats-bar">
+  <div class="stat"><div class="stat-val">7</div><div class="stat-label">Complete modules</div></div>
+  <div class="stat"><div class="stat-val">$10K</div><div class="stat-label">Monthly potential</div></div>
+  <div class="stat"><div class="stat-val">45</div><div class="stat-label">Suppliers included</div></div>
+  <div class="stat"><div class="stat-val">0</div><div class="stat-label">Experience needed</div></div>
+</div>
+
+<hr>
+<div class="section">
+  <div class="sec-label">Sound familiar?</div>
+  <div class="sec-title">You've seen other people do it. You've wondered why it isn't you.</div>
+  <div class="sec-body">You scroll through TikTok and watch people packing orders, showing off their Depop sales, flexing their PayPal balances. And you think — that looks achievable. So why haven't you done it?</div>
+  <div class="pain-grid">
+    <div class="pain-cell">You don't know where to source items that actually sell</div>
+    <div class="pain-cell">You've listed things before and got zero views</div>
+    <div class="pain-cell">You don't know how to take photos that stop the scroll</div>
+    <div class="pain-cell">You're not sure how to price things or write descriptions</div>
+    <div class="pain-cell">You've heard about Depop but don't know how to grow</div>
+    <div class="pain-cell">You want real income — not just occasional sales</div>
+  </div>
+  <div class="sec-body" style="color:#555">This course was built to fix every single one of those problems. Not with theory. With the exact system that works right now.</div>
+</div>
+
+<hr>
+<div class="section">
+  <div class="sec-label">What you're getting</div>
+  <div class="sec-title">7 modules. Everything you need. Nothing you don't.</div>
+  <div class="modules-list">
+    <div class="mod"><div class="mod-num">01</div><div><div class="mod-title">Introduction to Reselling on Depop</div><div class="mod-desc">What Depop is, why the opportunity is bigger than ever in 2026, how the business model works, and the exact income math that proves $10K months are real and achievable.</div></div></div>
+    <div class="mod"><div class="mod-num">02</div><div><div class="mod-title">Setting Up Your Account for Success</div><div class="mod-desc">Username, bio, profile photo, payment setup, shop policies, and how to build a shop that buyers trust on first visit. Every detail that most sellers get wrong — fixed before you list a single item.</div></div></div>
+    <div class="mod"><div class="mod-num">03</div><div><div class="mod-title">Photography & Listings for Maximum Sales</div><div class="mod-desc">How Depop's algorithm rewards clean photos. How to shoot hoodies, shirts, pants, and watches (including the lightbox and black glove techniques). The title formula. The description formula. All of it.</div></div></div>
+    <div class="mod"><div class="mod-num">04</div><div><div class="mod-title">Common Mistakes, Listing Strategy & Staying Safe</div><div class="mod-desc">When to list and when not to. Writing descriptions that sell. The three mistakes killing your listings — bad photos, bad tags, no promotion. Plus: what gets accounts banned and how to protect yours.</div></div></div>
+    <div class="mod"><div class="mod-num">05</div><div><div class="mod-title">Growing Your Account to $10K+ a Month</div><div class="mod-desc">Sourcing at scale, the daily system, cross-listing on eBay and Vinted, sending offers, building a TikTok audience, when to hire help, and the exact milestones from week one to month six.</div></div></div>
+    <div class="mod"><div class="mod-num">06</div><div><div class="mod-title">Analyzing Your Sales and Performance</div><div class="mod-desc">The 6 metrics that matter, how to read your Depop dashboard, spotting dead listings vs high performers, the weekly review routine, and how to diagnose and fix a slow week.</div></div></div>
+    <div class="mod"><div class="mod-num">07</div><div><div class="mod-title">Building & Expanding Your Brand</div><div class="mod-desc">TikTok, Instagram, YouTube — how to build an audience that funds itself. Your own website with zero platform fees. How to teach what you know and turn your knowledge into a second income stream.</div></div></div>
+  </div>
+</div>
+
+<hr>
+<div class="section">
+  <div class="sec-label">Also included</div>
+  <div class="sec-title">Extras that come with every enrolment.</div>
+  <div class="bonus-grid">
+    <div class="bonus-card"><div class="bonus-tag">Exclusive bonus</div><div class="bonus-title">Private Supplier List</div><div class="bonus-body">45 suppliers split into high-end (1:1 quality) and budget-friendly tiers — with direct links. The exact sources used to build profitable Depop shops. This list alone is worth the course fee.</div></div>
+    <div class="bonus-card"><div class="bonus-tag">Exclusive bonus</div><div class="bonus-title">Weekly performance tracker</div><div class="bonus-body">A ready-to-use template for tracking your 6 core metrics every week. Know exactly what's working, what's dead, and where your next dollar of growth is coming from.</div></div>
+    <div class="bonus-card"><div class="bonus-tag">Exclusive bonus</div><div class="bonus-title">Listing formula cheat sheet</div><div class="bonus-body">The exact title, description, and hashtag formula that gets listings found in Depop search. Copy, fill in, post. Removes all the guesswork from every listing you ever write.</div></div>
+    <div class="bonus-card"><div class="bonus-tag">Exclusive bonus</div><div class="bonus-title">Photography shot checklist</div><div class="bonus-body">A per-item checklist covering exactly which photos to take for every item type — hoodies, shirts, pants, watches, accessories. Never miss a shot that costs you a sale again.</div></div>
+  </div>
+</div>
+
+<div class="red-section">
+  <div class="red-title">This course is for you if...</div>
+  <div class="red-sub">You're ready to stop watching other people make money from this and start being one of them.</div>
+  <div class="checks">
+    <div class="check-row"><div class="chk">✓</div>You want a real income stream that fits around your life</div>
+    <div class="check-row"><div class="chk">✓</div>You have zero experience reselling and want to learn properly from the start</div>
+    <div class="check-row"><div class="chk">✓</div>You've tried before and got nowhere — and you want to know exactly why</div>
+    <div class="check-row"><div class="chk">✓</div>You want to build something that could replace or supplement your income long term</div>
+    <div class="check-row"><div class="chk">✓</div>You're serious enough to put the system to work — not just watch videos and do nothing</div>
+  </div>
+  <a class="cta-btn" href="https://demosales.learnworlds.com/course/how-to-be-a-succesful-depop-seller" style="background:#000000">Get Instant Access Now</a>
+</div>
+
+<hr>
+<div class="section">
+  <div class="sec-label">What you walk away with</div>
+  <div class="sec-title">Not just knowledge — a complete operating system.</div>
+  <div class="what-grid">
+    <div class="what-card"><div class="what-title">A live, optimised Depop shop</div><div class="what-body">Set up correctly from day one — account, photos, listings, policies, and pricing all dialled in.</div></div>
+    <div class="what-card"><div class="what-title">A daily routine that scales</div><div class="what-body">A structured system for sourcing, listing, shipping, and promoting that grows with you every month.</div></div>
+    <div class="what-card"><div class="what-title">Supplier access</div><div class="what-body">45 direct supplier links — high-end and budget — ready to use today.</div></div>
+    <div class="what-card"><div class="what-title">A social media brand</div><div class="what-body">The content strategy to build a TikTok and Instagram audience that drives buyers to your shop every day.</div></div>
+    <div class="what-card"><div class="what-title">Multiple income paths</div><div class="what-body">Reselling, content creation, your own website, and teaching others — all from one skill set.</div></div>
+    <div class="what-card"><div class="what-title">Data-driven decisions</div><div class="what-body">A weekly review system to track what's working, kill what's dead, and compound your growth every month.</div></div>
+  </div>
+</div>
+
+<hr>
+<div class="section">
+  <div class="sec-label">Common questions</div>
+  <div class="sec-title">You probably want to know...</div>
+  <div class="faq"><div class="faq-q">Do I need any experience to start?</div><div class="faq-a">None at all. Module 1 starts from scratch and assumes you know nothing. By Module 3 you'll already have your shop live and your first listings up. The course works whether you've never sold online before or you've tried and gotten nowhere.</div></div>
+  <div class="faq"><div class="faq-q">How much money do I need to start?</div><div class="faq-a">You can start sourcing from thrift stores with as little as $20–40. The course teaches you how to reinvest your first sales into more inventory so your business funds itself from the beginning.</div></div>
+  <div class="faq"><div class="faq-q">How long until I see results?</div><div class="faq-a">Most students make their first sale within 1–2 weeks of applying the course. Month 1 typically hits $500–$2,000 if you follow the system consistently. $10K months are realistically achievable from Month 4–6.</div></div>
+  <div class="faq"><div class="faq-q">Is this just about Depop?</div><div class="faq-a">No. Module 5 covers cross-listing on eBay, Vinted, and Poshmark. Module 7 covers building your own website and removing dependency on any platform. This is a complete reselling business education.</div></div>
+  <div class="faq"><div class="faq-q">What if I've already tried and it didn't work?</div><div class="faq-a">That's exactly who this course was built for. 90% of people who try reselling fail because of three fixable mistakes. Module 4 breaks all three down with the exact fix for each. Most students who came in having already failed see an immediate difference.</div></div>
+  <div class="faq"><div class="faq-q">Do I get lifetime access?</div><div class="faq-a">Yes. Lifetime access to all 7 modules, all bonuses, and any future updates — all included in one payment at no extra cost.</div></div>
+</div>
+
+<div class="final-cta">
+  <div class="final-title">The only thing standing between you and your first $10K month is the decision to start.</div>
+  <div class="final-sub">Every week you wait is a week someone else is building the shop, the audience, and the income you could have.</div>
+  <div class="price-was">Regular price</div>
+  <div class="price-now">Enrol Now</div>
+  <div class="price-desc">Lifetime access · All 7 modules · Supplier list · All bonuses</div>
+  <a class="cta-btn" href="https://demosales.learnworlds.com/course/how-to-be-a-succesful-depop-seller">Get Instant Access — Start Today</a>
+  <div class="footer-note">No subscriptions. One payment. Yours forever.</div>
+</div>
+
+</body>
+</html>
